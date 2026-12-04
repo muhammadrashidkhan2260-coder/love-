@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Kyun Tum Khas Ho — ADINA MARI JAAN ❤️ (Chapter 2)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="particles-canvas"></canvas>
+
+  <main class="app-shell" data-page="reasons">
+    <header class="top-bar fade-in-up">
+      <div class="brand-pill">
+        <span class="pulse-dot"></span>
+        <span>Chapter 2 / 5 • Reasons 💖</span>
+      </div>
+      <a class="music-btn" href="index.html" style="text-decoration:none;">← Back</a>
+    </header>
+
+    <div class="step-progress fade-in-up" aria-label="Journey progress">
+      <div class="step-dot done"></div>
+      <div class="step-dot active"></div>
+      <div class="step-dot"></div>
+      <div class="step-dot"></div>
+      <div class="step-dot"></div>
+    </div>
+
+    <section class="page-header fade-in-up delay-1">
+      <div class="hero-badge">✨ Har Ada Par Dil Fida</div>
+      <h1 class="title-display gradient-name">Kyun Tum Itni Khas Ho, Adina?</h1>
+      <p>Har card par click karo, meri jaan — aur dekho mere dil mein tumhare liye kitni pyari baatein chhupi hain.</p>
+    </section>
+
+    <section class="interactive-list fade-in-up delay-2" id="reasonsList">
+      <button class="tap-card open" type="button">
+        <div class="tap-card-head">
+          <div class="tap-card-left">
+            <div class="tap-card-icon">😊</div>
+            <div>
+              <div class="tap-card-title">Tumhari Muskurahat</div>
+              <div class="tap-card-hint">Tap to read • Dil ki baat</div>
+            </div>
+          </div>
+          <span class="tap-card-arrow">▼</span>
+        </div>
+        <div class="tap-card-body">
+          Adina meri jaan, jab tum hans deti ho na, toh mera poora din ban jata hai. Tumhari ek smile meri saari thakan aur tension pal bhar mein mita deti hai. <em>Your smile is my favorite magic.</em>
+        </div>
+      </button>
+
+      <button class="tap-card" type="button">
+        <div class="tap-card-head">
+          <div class="tap-card-left">
+            <div class="tap-card-icon">👀</div>
+            <div>
+              <div class="tap-card-title">Tumhari Pyari Aankhein</div>
+              <div class="tap-card-hint">Tap to open • Click karo</div>
+            </div>
+          </div>
+          <span class="tap-card-arrow">▼</span>
+        </div>
+        <div class="tap-card-body">
+          Log kehte hain samandar gehra hota hai, par unhon ne shayad tumhari aankhein nahi dekhi. Jab tum pyaar se dekhti ho, toh lagta hai waqt wahin ruk gaya hai.
+        </div>
+      </button>
+
+      <button class="tap-card" type="button">
+        <div class="tap-card-head">
+          <div class="tap-card-left">
+            <div class="tap-card-icon">🎙️</div>
+            <div>
+              <div class="tap-card-title">Tumhari Awaaz Ka Sukoon</div>
+              <div class="tap-card-hint">Tap to open • Click karo</div>
+            </div>
+          </div>
+          <span class="tap-card-arrow">▼</span>
+        </div>
+        <div class="tap-card-body">
+          Duniya ki har music ek taraf, aur tumhari awaaz ek taraf. Jab tum pyaar se baat karti ho, toh dil ko jo sukoon milta hai wo lafzon mein bayan nahi ho sakta. <em>Hearing your voice feels like home.</em>
+        </div>
+      </button>
+
+      <button class="tap-card" type="button">
+        <div class="tap-card-head">
+          <div class="tap-card-left">
+            <div class="tap-card-icon">😤💕</div>
+            <div>
+              <div class="tap-card-title">Tumhara Chhota Sa Gussa</div>
+              <div class="tap-card-hint">Tap to open • Cute secret</div>
+            </div>
+          </div>
+          <span class="tap-card-arrow">▼</span>
+        </div>
+        <div class="tap-card-body">
+          Sach bataun? Mujhe tumhara thoda sa nakhra aur gussa bhi bohat cute lagta hai — kyunki uske peeche bhi sirf mera pyaar aur haq chhupa hota hai. Aur tumhe manana mera favorite kaam hai!
+        </div>
+      </button>
+
+      <button class="tap-card" type="button">
+        <div class="tap-card-head">
+          <div class="tap-card-left">
+            <div class="tap-card-icon">🤲</div>
+            <div>
+              <div class="tap-card-title">Meri Har Dua Mein Tum</div>
+              <div class="tap-card-hint">Tap to open • Forever love</div>
+            </div>
+          </div>
+          <span class="tap-card-arrow">▼</span>
+        </div>
+        <div class="tap-card-body">
+          Main jab bhi Allah se apne liye kuch behtareen maangta hoon, toh dil se pehla naam <strong>ADINA MARI JAAN</strong> hi nikalta hai. You are my answered prayer.
+        </div>
+      </button>
+    </section>
+
+    <section class="love-card gold-border fade-in-up delay-3">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <span style="font-size:0.78rem; font-weight:700; color:var(--gold-accent); text-transform:uppercase; letter-spacing:0.06em;">💖 Love Note Generator</span>
+        <span id="noteCounter" style="font-size:0.76rem; color:var(--text-muted);">1 / 10</span>
+      </div>
+      <div class="reveal-box" style="margin-top:0; margin-bottom:14px;">
+        <p id="randomLoveText">Adina, tum wo chand ho jise dekh kar meri har raat khoobsurat ho jati hai. 🌙❤️</p>
+        <p class="en-note" id="randomLoveSub">Every heartbeat of mine quietly whispers your name.</p>
+      </div>
+      <button class="btn-secondary" id="nextNoteBtn" type="button">
+        <span>✨ Ek Aur Pyari Baat Padho</span>
+      </button>
+    </section>
+
+    <footer class="seq-footer fade-in-up delay-3">
+      <a class="btn-primary" href="dil-ki-baat.html">
+        <span>Next: Dil Ke Raaz &amp; Ek Sawal 💌</span>
+        <span>→</span>
+      </a>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

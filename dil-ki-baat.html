@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Do You Love Me? — ADINA MARI JAAN 💌 (Chapter 3)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="particles-canvas"></canvas>
+
+  <main class="app-shell" data-page="secrets">
+    <header class="top-bar fade-in-up">
+      <div class="brand-pill">
+        <span class="pulse-dot"></span>
+        <span>Chapter 3 / 5 • Dil Ki Baat 💌</span>
+      </div>
+      <a class="music-btn" href="reasons.html" style="text-decoration:none;">← Back</a>
+    </header>
+
+    <div class="step-progress fade-in-up" aria-label="Journey progress">
+      <div class="step-dot done"></div>
+      <div class="step-dot done"></div>
+      <div class="step-dot active"></div>
+      <div class="step-dot"></div>
+      <div class="step-dot"></div>
+    </div>
+
+    <section class="page-header fade-in-up delay-1">
+      <div class="hero-badge">🔐 Sealed With Love</div>
+      <h1 class="title-display gradient-name">Dil Ke Chhupe Raaz</h1>
+      <p>Yeh band lifaafe sirf <strong>Adina</strong> ke liye hain — pehle inhein kholo, aur neeche mere sabse zaroori sawal ka jawab do! ❤️</p>
+    </section>
+
+    <section class="interactive-list fade-in-up delay-2" id="envelopesList">
+      <button class="tap-card" type="button">
+        <div class="tap-card-head">
+          <div class="tap-card-left">
+            <div class="tap-card-icon">💌</div>
+            <div>
+              <div class="tap-card-title">Lifaafa #1: Pehla Ehsaas</div>
+              <div class="tap-card-hint">Tap to break the heart seal</div>
+            </div>
+          </div>
+          <span class="tap-card-arrow">▼</span>
+        </div>
+        <div class="tap-card-body">
+          Jab pehli baar tumse baat hui thi, tab mujhe andaza nahi tha ke tum meri poori duniya ban jaogi. Aaj lagta hai tumhare bina sab kuch adhoora hai, Adina meri jaan.
+        </div>
+      </button>
+
+      <button class="tap-card" type="button">
+        <div class="tap-card-head">
+          <div class="tap-card-left">
+            <div class="tap-card-icon">🌹</div>
+            <div>
+              <div class="tap-card-title">Lifaafa #2: Jab Tum Paas Hoti Ho</div>
+              <div class="tap-card-hint">Tap to open secret message</div>
+            </div>
+          </div>
+          <span class="tap-card-arrow">▼</span>
+        </div>
+        <div class="tap-card-body">
+          Jab tum mere saath hoti ho ya baat kar rahi hoti ho, toh dil ki dhadkan tez ho jati hai aur chehre par khud-ba-khud ek muskurahat aa jati hai. <em>You are my purest happiness.</em>
+        </div>
+      </button>
+
+      <button class="tap-card" type="button">
+        <div class="tap-card-head">
+          <div class="tap-card-left">
+            <div class="tap-card-icon">👑</div>
+            <div>
+              <div class="tap-card-title">Lifaafa #3: ADINA MARI JAAN</div>
+              <div class="tap-card-hint">Special royal confession</div>
+            </div>
+          </div>
+          <span class="tap-card-arrow">▼</span>
+        </div>
+        <div class="tap-card-body">
+          Chahe hazaar log mil jayein, meri nazrein sirf tumhe hi dhoondhengi. Kyunki jo jagah mere dil mein <strong>ADINA MARI JAAN</strong> ki hai, wo kisi aur ke liye kabhi ban hi nahi sakti. ❤️
+        </div>
+      </button>
+    </section>
+
+    <section class="love-card gold-border fade-in-up delay-3" style="text-align:center;">
+      <span class="hero-badge" style="margin-bottom:8px;">💘 Dil Ka Sabse Bada Sawal</span>
+      <h2 class="title-display" style="font-size:1.75rem; margin-bottom:6px;">DO YOU LOVE ME? ❤️</h2>
+      <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:10px;">
+        Adina meri jaan, sach sach batao... (Himmat hai toh <strong>No</strong> par click karke dikhao 😘)
+      </p>
+
+      <div class="love-arena" id="loveArena">
+        <button class="btn-primary yes-love-btn" id="yesLoveBtn" type="button">
+          <span>❤️ YES, I Love You So Much!</span>
+        </button>
+
+        <button class="no-dodge-btn" id="noDodgeBtn" type="button">🙈 No</button>
+      </div>
+
+      <div class="reveal-box" id="quizResult" style="display:none; text-align:left;">
+        <span class="reveal-tag" id="quizTag">💖 Jawab Mil Gaya!</span>
+        <p id="quizMsg"></p>
+      </div>
+    </section>
+
+    <footer class="seq-footer fade-in-up delay-3">
+      <a class="btn-primary" href="promises.html">
+        <span>Next: Mere Waade Tumse 💍</span>
+        <span>→</span>
+      </a>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

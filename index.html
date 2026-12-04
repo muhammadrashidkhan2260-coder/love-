@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ADINA MARI JAAN ❤️ — Chapter 1</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Shocking Dramatic Intro Gate -->
+  <div class="intro-gate" id="introGate" role="dialog" aria-label="Unlock my heart for Adina">
+    <div class="hero-badge">✨ Sirf Ek Khaas Insaan Ke Liye ✨</div>
+    <h2 class="gate-title">Dil Ka Darwaza Band Hai...</h2>
+    <p class="gate-sub">Yeh sirf <strong style="color:#ff85a2;">Adina</strong> ke ek touch se khulta hai. Apna hath is dil par rakho, meri jaan.</p>
+
+    <div class="heart-lock-wrap" id="unlockHeartBtn" role="button" tabindex="0" aria-label="Tap heart to unlock">
+      <div class="heart-ring"></div>
+      <div class="heart-ring"></div>
+      <button class="crystal-heart-btn" type="button" aria-label="Unlock Heart">
+        <svg viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="heartGrad" x1="15" y1="10" x2="105" y2="100" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ff85a2" />
+              <stop offset="45%" stop-color="#ff2e63" />
+              <stop offset="100%" stop-color="#a80038" />
+            </linearGradient>
+          </defs>
+          <path d="M60 100C60 100 10 68 10 34C10 17 23 5 38 5C48 5 56 10 60 18C64 10 72 5 82 5C97 5 110 17 110 34C110 68 60 100 60 100Z" fill="url(#heartGrad)" stroke="#ffd6e0" stroke-width="2.5"/>
+          <path d="M35 24C27 25 22 32 22 40" stroke="rgba(255,255,255,0.65)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="tap-hint">👆 Tap The Heart To Enter My World ❤️</div>
+  </div>
+
+  <main class="app-shell" data-page="home">
+    <header class="top-bar fade-in-up">
+      <div class="brand-pill">
+        <span class="pulse-dot"></span>
+        <span>Chapter 1 / 5 • Start ❤️</span>
+      </div>
+      <button class="music-btn" id="replayIntroBtn" type="button" title="Replay Surprise">✨ Intro</button>
+    </header>
+
+    <div class="step-progress fade-in-up" aria-label="Journey progress">
+      <div class="step-dot active"></div>
+      <div class="step-dot"></div>
+      <div class="step-dot"></div>
+      <div class="step-dot"></div>
+      <div class="step-dot"></div>
+    </div>
+
+    <section class="page-header fade-in-up delay-1">
+      <div class="hero-badge">💖 Meri Duniya Ki Malkaa</div>
+      <h1 class="title-display gradient-name" style="font-size: 2.55rem;">ADINA MARI JAAN</h1>
+      <p class="script-accent" style="font-size: 1.4rem; margin-bottom: 6px;">You are my favorite heartbeat, my peace, my everything.</p>
+      <p>Assalam-o-Alaikum Meri Jaan... Aaj main ne apne dil ke har jazbaat ko is pyare se safar mein sajaya hai. Har page par <strong>Next</strong> karti jao — aakhir mein tumhare liye ek <strong>Grand Surprise</strong> hai! ❤️</p>
+    </section>
+
+    <section class="love-card gold-border fade-in-up delay-2">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
+        <span style="font-size:0.78rem; font-weight:700; color:var(--gold-accent); letter-spacing:0.06em; text-transform:uppercase;">💌 Dil Se Pehla Paigham</span>
+        <span style="font-size:1.2rem;">🌹</span>
+      </div>
+      <p class="urdu-text" style="font-size: 1.15rem; text-align: right; margin-bottom: 8px;">
+        تم میری زندگی کی وہ خوبصورت کہانی ہو، جسے میں ہر روز نئے پیار سے پڑھنا چاہتا ہوں۔
+      </p>
+      <p style="font-size: 0.93rem; color: var(--rose-blush);">
+        <em>"Tum meri zindagi ki wo khoobsurat kahani ho, jise main har roz naye pyaar se jeena chahta hoon."</em>
+      </p>
+    </section>
+
+    <section class="love-card fade-in-up delay-3">
+      <h2 class="title-display" style="font-size: 1.45rem; margin-bottom: 4px;">Aaj Kya Sunna Chahti Ho? ✨</h2>
+      <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 14px;">Kisi bhi dil par click karo, Adina meri jaan — har click mein naya pyaar chhupa hai:</p>
+
+      <div class="options-grid" id="moodOptions">
+        <button class="option-btn active" type="button" data-mood="tareef">
+          <span class="opt-emoji">🌸</span>
+          <span class="opt-title">Meri Tareef</span>
+          <span class="opt-sub">Tum kitni pyari ho</span>
+        </button>
+        <button class="option-btn" type="button" data-mood="sachai">
+          <span class="opt-emoji">💓</span>
+          <span class="opt-title">Dil Ki Sachai</span>
+          <span class="opt-sub">Mere dil ka haal</span>
+        </button>
+        <button class="option-btn" type="button" data-mood="raaz">
+          <span class="opt-emoji">🤫</span>
+          <span class="opt-title">Ek Pyara Raaz</span>
+          <span class="opt-sub">Jo sirf tumhare liye</span>
+        </button>
+        <button class="option-btn" type="button" data-mood="yaad">
+          <span class="opt-emoji">🌙</span>
+          <span class="opt-title">Tumhari Yaad</span>
+          <span class="opt-sub">Har pal tumhara khayal</span>
+        </button>
+      </div>
+
+      <div class="reveal-box" id="moodReveal">
+        <span class="reveal-tag" id="moodTag">🌸 Meri Tareef</span>
+        <p id="moodUrdu">Adina meri jaan, jab tum muskurati ho na, lagta hai poori duniya roshan ho gayi hai. Tumhari saadgi aur tumhari pyari si aankhein meri sabse badi kamzori hain.</p>
+        <p class="en-note" id="moodEn">You don’t even realize how effortlessly you make my world brighter, my love.</p>
+      </div>
+    </section>
+
+    <footer class="seq-footer fade-in-up delay-3">
+      <a class="btn-primary" href="reasons.html">
+        <span>Next: Kyun Tum Khas Ho ❤️</span>
+        <span>→</span>
+      </a>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
